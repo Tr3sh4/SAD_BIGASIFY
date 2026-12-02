@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#efe5cf"/>
+  <g fill="#b8892a" opacity="0.55">
+    <circle cx="200" cy="165" r="42"/>
+    <path d="M140 260c0-24 27-40 60-40s60 16 60 40v10H140v-10Z"/>
+  </g>
+  <text x="200" y="330" font-family="Arial, sans-serif" font-size="20" fill="#7a6a58" text-anchor="middle">Image unavailable</text>
+</svg>
